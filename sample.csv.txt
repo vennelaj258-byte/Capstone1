@@ -1,0 +1,4 @@
+day,location,notes
+1,Paris,Visit Eiffel Tower and nearby cafes
+2,Rome,Explore Colosseum and try local pasta
+3,Barcelona,Relax at the beach and city walk
